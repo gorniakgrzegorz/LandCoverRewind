@@ -1,7 +1,7 @@
 # Land Cover Rewind 1985–2025
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332551.svg)](https://doi.org/10.5281/zenodo.24332551)
-[![tests](https://github.com/gorniakgrzegorz/urban-sprawl-tor-byd-random-forest/actions/workflows/tests.yml/badge.svg)](https://github.com/gorniakgrzegorz/urban-sprawl-tor-byd-random-forest/actions/workflows/tests.yml)
+[![tests](https://github.com/gorniakgrzegorz/LandCoverRewind/actions/workflows/tests.yml/badge.svg)](https://github.com/gorniakgrzegorz/LandCoverRewind/actions/workflows/tests.yml)
 
 Land Cover Rewind reconstructs built-up land and four-class land cover for the epochs 1985, 1990, … 2025 for any area on Earth covered by the Landsat archive. A Random Forest classifier trained on a present-day 10 m land cover map labels annual Landsat composites of earlier years; an extent mask and a monotonic accumulation rule turn the per-epoch probabilities into a consistent series. The package also reports landscape metrics and growth forms (infill, edge expansion, leapfrog) for every period.
 

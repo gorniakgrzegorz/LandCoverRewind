@@ -39,7 +39,7 @@
    "resource_type": "dataset"
   },
   {
-   "identifier": "https://github.com/gorniakgrzegorz/urban-sprawl-tor-byd-random-forest",
+   "identifier": "https://github.com/gorniakgrzegorz/LandCoverRewind",
    "relation": "isSupplementTo"
   },
   {

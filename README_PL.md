@@ -14,7 +14,7 @@ Wersja angielska: [README.md](README.md); samouczek (EN): [USER_GUIDE.md](USER_G
 
 1. **Zainstaluj Python 3.12.** Wejdź na https://www.python.org/downloads/windows/, pobierz instalator *Python 3.12* (Windows installer 64-bit) i uruchom go. **Zaznacz pole „Add python.exe to PATH”** na pierwszym ekranie instalatora, potem kliknij *Install Now*. Nowsze wersje (3.14 i dalsze) nie są jeszcze sprawdzone.
 2. **Pobierz aplikację.** Pobierz archiwum ZIP aplikacji (z rekordu Zenodo albo ze strony repozytorium GitHub: zielony przycisk *Code* → *Download ZIP*) i rozpakuj je (prawy przycisk myszy → *Wyodrębnij wszystkie*).
-3. **Uruchom.** W rozpakowanym folderze `aplikacja` kliknij dwukrotnie plik `run_windows.bat`. Pierwsze uruchomienie instaluje potrzebne pakiety (około 5–10 minut, zależnie od łącza); czarne okno konsoli musi pozostać otwarte przez cały czas pracy aplikacji.
+3. **Uruchom.** W rozpakowanym folderze kliknij dwukrotnie plik `run_windows.bat`. Pierwsze uruchomienie instaluje potrzebne pakiety (około 5–10 minut, zależnie od łącza); czarne okno konsoli musi pozostać otwarte przez cały czas pracy aplikacji.
 4. **Pracuj w przeglądarce.** Aplikacja otworzy się sama w przeglądarce (adres http://localhost:8501). Na ekranie znajdziesz instrukcję krok po kroku: wskaż obszar na mapie, sprawdź ustawienia, kliknij **Uruchom obliczenia**, obejrzyj i pobierz wyniki.
 
 Wymagania: połączenie z internetem (sprawdzono na komputerze z 8 GB pamięci RAM i dwoma rdzeniami; szczytowego zużycia pamięci nie mierzono), około 2 GB miejsca na dysku na pakiety.
@@ -22,7 +22,7 @@ Wymagania: połączenie z internetem (sprawdzono na komputerze z 8 GB pamięci R
 ## Dla zaawansowanych: Linux, macOS, wiersz poleceń, Docker
 
 ```bash
-cd aplikacja
+cd LandCoverRewind
 python -m venv .venv
 # Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt   # albo requirements-lock.txt: dokładnie sprawdzone środowisko

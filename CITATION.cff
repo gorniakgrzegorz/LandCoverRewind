@@ -6,7 +6,7 @@ abstract: "Software that reconstructs built-up land and four-class land cover fo
 version: "1.5.1"
 date-released: "2026-12-02"
 license: MIT
-repository-code: "https://github.com/gorniakgrzegorz/urban-sprawl-tor-byd-random-forest"
+repository-code: "https://github.com/gorniakgrzegorz/LandCoverRewind"
 doi: 10.5281/zenodo.24332551
 authors:
   - family-names: "Górniak"

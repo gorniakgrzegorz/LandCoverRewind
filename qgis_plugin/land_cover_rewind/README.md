@@ -2,7 +2,7 @@
 
 Reconstruct built-up land and four-class land cover for 1985–2025 over any area,
 straight from QGIS. The plugin drives the open-source
-[Land Cover Rewind](https://github.com/gorniakgrzegorz/urban-sprawl-tor-byd-random-forest)
+[Land Cover Rewind](https://github.com/gorniakgrzegorz/LandCoverRewind)
 workflow: a Random Forest classifier trained on present-day 10 m land cover labels
 classifies Landsat composites read anonymously from the Microsoft Planetary Computer,
 with an extent mask and monotonic accumulation producing a consistent 30 m series.
@@ -17,12 +17,12 @@ loads the resulting GeoTIFFs and land cover polygons into QGIS already styled.
 - QGIS 3.34 or newer.
 - Land Cover Rewind 1.5.0 or newer for the polygon layers (older versions give rasters only).
 - A Python interpreter with the `landcoverrewind` dependencies installed. From the
-  project's `aplikacja/` folder:
+  repository's main folder:
   ```bash
   python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
   pip install -r requirements.txt
   ```
-- The path to `landcoverrewind_cli.py` (the `aplikacja/` folder of the repository).
+- The path to `landcoverrewind_cli.py` (the main folder of the repository).
 
 You can point the plugin at the QGIS Python itself only if the dependencies are
 installed there; a separate virtual environment is usually cleaner.
